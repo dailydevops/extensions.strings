@@ -9,7 +9,7 @@ A modern .NET library providing essential extension methods for `System.String` 
 ## Features
 
 - 🎯 **Simple & Intuitive API** - Extension methods that feel natural to use
-- 🚀 **Multi-Framework Support** - Compatible with .NET Standard 2.0, .NET 8.0, .NET 9.0, and .NET 10.0
+- 🚀 **Multi-Framework Support** - Compatible with .NET Standard 2.0, .NET 10.0, and .NET 11.0
 - 📦 **Minimal Dependencies** - Single, lightweight external dependency (`NetEvolve.Arguments`)
 - 🔒 **Null-Safe** - Proper argument validation with meaningful exceptions
 
@@ -90,9 +90,8 @@ string result3 = text.EnsureStartsWith("HELLO", StringComparison.OrdinalIgnoreCa
 ## Supported Frameworks
 
 - .NET Standard 2.0
-- .NET 8.0
-- .NET 9.0
 - .NET 10.0
+- .NET 11.0
 
 ## Contributing
 
